@@ -102,3 +102,10 @@ if st.button("Analyze emotion", type="primary"):
         }
         st.caption("Model scores for each emotion")
         st.bar_chart(scores)
+
+st.caption(
+    "Model Disclaimer: This LSTM model provides experimental "
+    "predictions across six emotion categories. Results may vary "
+    "due to dataset limitations, class imbalance, and the subjective "
+    "nature of human emotions. Predictions are indicative, not definitive."
+)
